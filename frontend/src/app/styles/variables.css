@@ -1,0 +1,8 @@
+:root {
+  --font-main: 'Roboto', sans-serif;
+  --font-secondary: 'Lato', sans-serif;
+
+  --font-weight-reg: 400;
+  --font-weight-med: 500;
+  --font-weight-bold: 700;
+}
