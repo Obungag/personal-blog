@@ -1,10 +1,12 @@
-import { StrictMode } from "react";
-import { createRoot } from "react-dom/client";
-import App from "./app/App";
-import "./app/styles/index.css";
+ import { testFetch } from './lib/supabase';
 
-createRoot(document.getElementById("root")!).render(
-  <StrictMode>
-    <App />
-  </StrictMode>,
-);
+console.log('🚀 Приложение запускается...');
+
+
+testFetch()
+  .then((data) => {
+    console.log('✅ Связь с Supabase установлена. Полученные посты:', data);
+  })
+  .catch((err) => {
+    console.error('❌ Ошибка при проверке связи:', err);
+  });
